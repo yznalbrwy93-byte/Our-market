@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من نحن | سوقنا</title>
+  <meta name="description" content="تعرّف على سوقنا: متجر إلكتروني بسيط يهدف إلى تجربة تسوّق سهلة ومنتجات مختارة بعناية.">
+  <meta property="og:title" content="من نحن | سوقنا">
+  <meta property="og:description" content="تعرّف على سوقنا: متجر إلكتروني بسيط يهدف إلى تجربة تسوّق سهلة ومنتجات مختارة بعناية.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- الخطوط العربية من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <!-- ملف التنسيقات المنفصل -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="38" height="38">
+        سوقنا
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="products.html">المنتجات</a>
+          <a href="about.html" class="active" aria-current="page">من نحن</a>
+          <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false">☾</button>
+        <a class="icon-btn" href="cart.html" aria-label="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">من نحن</span>
+        <h1>قصة سوقنا</h1>
+      </div>
+    </section>
+
+    <section class="container split">
+      <div class="reveal">
+        <h2>سوق قريب منك أينما كنت</h2>
+        <p>سوقنا متجر إلكتروني بسيط وُلد كفكرة مشروع جامعي، هدفه أن يجمع منتجات منوّعة مختارة بعناية في مكان واحد وبتجربة تسوّق سهلة وواضحة.</p>
+        <p class="muted">نؤمن أن التسوّق عبر الإنترنت يجب أن يكون سريعاً ومريحاً: تصفّح، اختر، وأضف إلى السلة بضغطة واحدة.</p>
+        <a class="btn btn-primary" href="products.html">تصفّح المنتجات</a>
+      </div>
+      <img class="reveal" src="images/hero.jpg" alt="منتجات متجر سوقنا" loading="lazy" width="1200" height="900">
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">قيمنا</span><h2>ما الذي يميّزنا؟</h2></div></div>
+        <div class="values">
+          <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.700 5.600 6.100.900-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.900z"/></svg></div><h3>الجودة أولاً</h3><p>نختار كل منتج بعناية قبل عرضه في المتجر.</p></article>
+          <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.600-9.500-9A5.500 5.500 0 0 1 12 6a5.500 5.500 0 0 1 9.500 6c-2.500 4.400-9.500 9-9.500 9z"/></svg></div><h3>رضا العميل</h3><p>نهتم بتجربتك من أول زيارة حتى استلام الطلب.</p></article>
+          <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>الثقة والوضوح</h3><p>أسعار واضحة بلا رسوم مخفية.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">كيف يعمل؟</span><h2>ثلاث خطوات فقط</h2></div></div>
+        <div class="steps">
+          <article class="step reveal"><h3>اختر منتجك</h3><p class="muted">تصفّح الأقسام أو ابحث عمّا تريد.</p></article>
+          <article class="step reveal"><h3>أضفه إلى السلة</h3><p class="muted">حدّد الكمية واستخدم كود الخصم.</p></article>
+          <article class="step reveal"><h3>استلم طلبك</h3><p class="muted">أتمم الطلب وانتظر وصوله إليك.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" style="padding-top:0">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">الأسئلة الشائعة</span><h2>أسئلة يكثر طرحها</h2></div></div>
+        <details><summary>كم تبلغ رسوم الشحن؟</summary><p>رسوم الشحن ٢٥ ر.س، ومجاني للطلبات من ٣٠٠ ر.س فأكثر.</p></details>
+        <details><summary>هل يوجد كود خصم؟</summary><p>نعم، استخدم الكود SOUQNA10 في صفحة السلة للحصول على خصم ١٠٪.</p></details>
+        <details><summary>هل يمكنني استرجاع المنتج؟</summary><p>نعم، يمكنك استرجاع المنتج خلال ١٤ يوماً من الاستلام.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"> سوقنا</a>
+          <p class="muted">متجر إلكتروني بسيط يجمع لك منتجات منوّعة مختارة بعناية في مكان واحد.</p>
+        </div>
+        <div>
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="cart.html">سلة التسوق</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>الأقسام</h3>
+          <ul>
+            <li><a href="products.html?cat=إلكترونيات">إلكترونيات</a></li>
+            <li><a href="products.html?cat=أزياء">أزياء</a></li>
+            <li><a href="products.html?cat=المنزل">المنزل</a></li>
+            <li><a href="products.html?cat=عطور">عطور</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>عن المتجر</h3>
+          <ul>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="about.html#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> سوقنا — مشروع جامعي لتصميم صفحات الويب.</p>
+    </div>
+  </footer>
+
+  <button class="icon-btn to-top" id="toTop" type="button" aria-label="العودة إلى أعلى الصفحة">↑</button>
+
+  <!-- ملفات الجافاسكربت المنفصلة -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

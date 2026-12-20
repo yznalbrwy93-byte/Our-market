@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سوقنا | متجرك الإلكتروني لكل ما تحتاجه</title>
+  <meta name="description" content="سوقنا متجر إلكتروني بسيط يقدّم إلكترونيات وأزياء وعطوراً ومستلزمات منزلية بأسعار مناسبة وشحن سريع.">
+  <meta property="og:title" content="سوقنا | متجرك الإلكتروني لكل ما تحتاجه">
+  <meta property="og:description" content="سوقنا متجر إلكتروني بسيط يقدّم إلكترونيات وأزياء وعطوراً ومستلزمات منزلية بأسعار مناسبة وشحن سريع.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- الخطوط العربية من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <!-- ملف التنسيقات المنفصل -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="38" height="38">
+        سوقنا
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="القائمة الرئيسية">
+          <a href="index.html" class="active" aria-current="page">الرئيسية</a>
+          <a href="products.html">المنتجات</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false">☾</button>
+        <a class="icon-btn" href="cart.html" aria-label="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== القسم الرئيسي (Hero) ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">أهلاً بك في سوقنا</span>
+          <h1>كل ما تحتاجه في <span>سوق واحد</span></h1>
+          <p class="lead">منتجات منوّعة مختارة بعناية: إلكترونيات، أزياء، عطور ومستلزمات منزلية، تصلك إلى باب بيتك بأسعار مناسبة.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="products.html">تسوّق الآن</a>
+            <a class="btn btn-ghost" href="#offer">عرض اليوم</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong data-count="1200">0</strong><span>عميل سعيد</span></div>
+            <div><strong data-count="24">0</strong><span>منتجات مختارة</span></div>
+            <div><strong data-count="4">0</strong><span>أقسام متنوّعة</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="images/hero.jpg" alt="تشكيلة من منتجات سوقنا" width="1200" height="900" fetchpriority="high">
+          <div class="hero-badge">شحن مجاني <small>للطلبات من ٣٠٠ ر.س</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== مميزات المتجر ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container features">
+        <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>توصيل سريع</h3><p>نوصل طلبك خلال أيام قليلة إلى باب بيتك.</p></article>
+        <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>دفع آمن</h3><p>بياناتك محمية في كل خطوة من خطوات الشراء.</p></article>
+        <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="M8 5L4 9l4 4"/></svg></div><h3>استرجاع سهل</h3><p>يمكنك استرجاع المنتج خلال ١٤ يوماً.</p></article>
+        <article class="feature reveal"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5z"/></svg></div><h3>دعم متواصل</h3><p>فريقنا جاهز للإجابة عن استفساراتك.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== الأقسام ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">الأقسام</span><h2>تسوّق حسب القسم</h2></div>
+        </div>
+        <div class="cats">
+          <a class="cat-card reveal" href="products.html?cat=إلكترونيات"><img src="images/headphones.jpg" alt="" loading="lazy" width="720" height="720"><span>إلكترونيات <b>←</b></span></a>
+          <a class="cat-card reveal" href="products.html?cat=أزياء"><img src="images/bag.jpg" alt="" loading="lazy" width="720" height="720"><span>أزياء <b>←</b></span></a>
+          <a class="cat-card reveal" href="products.html?cat=المنزل"><img src="images/dallah.jpg" alt="" loading="lazy" width="720" height="720"><span>المنزل <b>←</b></span></a>
+          <a class="cat-card reveal" href="products.html?cat=عطور"><img src="images/perfume.jpg" alt="" loading="lazy" width="720" height="720"><span>عطور <b>←</b></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== منتجات مميزة (تُملأ من ملف home.js) ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">الأكثر طلباً</span><h2>منتجات مميزة</h2></div>
+          <a class="btn btn-ghost" href="products.html">عرض كل المنتجات</a>
+        </div>
+        <div class="product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== عرض اليوم ===== -->
+    <section class="section" id="offer" style="padding-top:0">
+      <div class="container">
+        <div class="promo reveal">
+          <div>
+            <h2>عرض اليوم: خصم ١٠٪ على كل المنتجات</h2>
+            <p>استخدم الكود <code>SOUQNA10</code> في صفحة السلة قبل انتهاء الوقت.</p>
+            <a class="btn btn-accent" href="products.html">استفد من العرض</a>
+          </div>
+          <div class="promo-timer" role="timer" aria-label="الوقت المتبقي للعرض">
+            <div><strong id="tSeconds">00</strong><span>ثانية</span></div>
+            <div><strong id="tMinutes">00</strong><span>دقيقة</span></div>
+            <div><strong id="tHours">00</strong><span>ساعة</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== آراء العملاء ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">آراء العملاء</span><h2>ماذا يقولون عن سوقنا؟</h2></div></div>
+        <div class="reviews">
+          <blockquote class="review reveal" style="margin:0"><div class="stars">★★★★★</div><p>وصلني الطلب بسرعة والمنتج مطابق للصور تماماً. تجربة ممتازة.</p><footer><span class="avatar">س</span> سارة</footer></blockquote>
+          <blockquote class="review reveal" style="margin:0"><div class="stars">★★★★★</div><p>الموقع سهل الاستخدام والأسعار مناسبة جداً مقارنة بغيره.</p><footer><span class="avatar">خ</span> خالد</footer></blockquote>
+          <blockquote class="review reveal" style="margin:0"><div class="stars">★★★★☆</div><p>أعجبتني جودة العطر والتغليف الأنيق. سأطلب مرة أخرى.</p><footer><span class="avatar">ن</span> نورة</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== النشرة البريدية ===== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="newsletter reveal">
+          <h2>اشترك في نشرتنا</h2>
+          <p class="muted">كن أول من يعرف بالعروض والمنتجات الجديدة.</p>
+          <form id="newsletterForm">
+            <input class="field" type="email" name="email" placeholder="بريدك الإلكتروني" aria-label="بريدك الإلكتروني" required>
+            <button class="btn btn-primary" type="submit">اشترك</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"> سوقنا</a>
+          <p class="muted">متجر إلكتروني بسيط يجمع لك منتجات منوّعة مختارة بعناية في مكان واحد.</p>
+        </div>
+        <div>
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="cart.html">سلة التسوق</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>الأقسام</h3>
+          <ul>
+            <li><a href="products.html?cat=إلكترونيات">إلكترونيات</a></li>
+            <li><a href="products.html?cat=أزياء">أزياء</a></li>
+            <li><a href="products.html?cat=المنزل">المنزل</a></li>
+            <li><a href="products.html?cat=عطور">عطور</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>عن المتجر</h3>
+          <ul>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="about.html#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> سوقنا — مشروع جامعي لتصميم صفحات الويب.</p>
+    </div>
+  </footer>
+
+  <button class="icon-btn to-top" id="toTop" type="button" aria-label="العودة إلى أعلى الصفحة">↑</button>
+
+  <!-- ملفات الجافاسكربت المنفصلة -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

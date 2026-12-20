@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنتجات | سوقنا</title>
+  <meta name="description" content="تصفّح جميع منتجات سوقنا مع البحث والتصفية حسب القسم والترتيب حسب السعر أو التقييم.">
+  <meta property="og:title" content="المنتجات | سوقنا">
+  <meta property="og:description" content="تصفّح جميع منتجات سوقنا مع البحث والتصفية حسب القسم والترتيب حسب السعر أو التقييم.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <!-- الخطوط العربية من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <!-- ملف التنسيقات المنفصل -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الشريط العلوي ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="38" height="38">
+        سوقنا
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="products.html" class="active" aria-current="page">المنتجات</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false">☾</button>
+        <a class="icon-btn" href="cart.html" aria-label="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">المتجر</span>
+        <h1>جميع المنتجات</h1>
+        <p>ابحث عن منتجك، اختر القسم المناسب، ورتّب النتائج كما تحب.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج">
+        <select id="sortSelect" aria-label="ترتيب المنتجات">
+          <option value="default">الترتيب الافتراضي</option>
+          <option value="price-asc">السعر: من الأقل إلى الأعلى</option>
+          <option value="price-desc">السعر: من الأعلى إلى الأقل</option>
+          <option value="rating">الأعلى تقييماً</option>
+        </select>
+      </div>
+      <!-- أزرار الأقسام تُنشأ من ملف products.js -->
+      <div class="chips" id="chips"></div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="product-grid" id="productsGrid"></div>
+      <div class="empty" id="emptyBox" hidden>
+        <h3>لا توجد نتائج</h3>
+        <p class="muted">جرّب كلمة بحث أخرى أو اختر قسماً مختلفاً.</p>
+        <button class="btn btn-primary" id="resetBtn" type="button">عرض كل المنتجات</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"> سوقنا</a>
+          <p class="muted">متجر إلكتروني بسيط يجمع لك منتجات منوّعة مختارة بعناية في مكان واحد.</p>
+        </div>
+        <div>
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">المنتجات</a></li>
+            <li><a href="cart.html">سلة التسوق</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>الأقسام</h3>
+          <ul>
+            <li><a href="products.html?cat=إلكترونيات">إلكترونيات</a></li>
+            <li><a href="products.html?cat=أزياء">أزياء</a></li>
+            <li><a href="products.html?cat=المنزل">المنزل</a></li>
+            <li><a href="products.html?cat=عطور">عطور</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>عن المتجر</h3>
+          <ul>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="about.html#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> سوقنا — مشروع جامعي لتصميم صفحات الويب.</p>
+    </div>
+  </footer>
+
+  <button class="icon-btn to-top" id="toTop" type="button" aria-label="العودة إلى أعلى الصفحة">↑</button>
+
+  <!-- ملفات الجافاسكربت المنفصلة -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
